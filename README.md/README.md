@@ -17,3 +17,9 @@ My Kaggle Learn course-completion certificates (Kaggle account: farhanagilalmunz
 | 9 | Computer Vision | 27 November 2026 | 09-computer-vision-certificate.png | [Verify on Kaggle](https://www.kaggle.com/learn/certification/farhanagilalmunzid/computer-vision) |
 | 10 | Time Series | 27 November 2026 | 10-time-series-certificate.png | [Verify on Kaggle](https://www.kaggle.com/learn/certification/farhanagilalmunzid/time-series) |
 | 11 | Data Cleaning | 27 November 2026 | 11-data-cleaning-certificate.png | [Verify on Kaggle](https://www.kaggle.com/learn/certification/farhanagilalmunzid/data-cleaning) |
+| 12 | Intro to SQL | 27 November 2026 | 12-intro-to-sql-certificate.png | [Verify on Kaggle](https://www.kaggle.com/learn/certification/farhanagilalmunzid/intro-to-sql) |
+| 13 | Advanced SQL | 27 November 2026 | 13-advanced-sql-certificate.png | [Verify on Kaggle](https://www.kaggle.com/learn/certification/farhanagilalmunzid/advanced-sql) |
+| 14 | Geospatial Analysis | 27 November 2026 | 14-geospatial-analysis-certificate.png | [Verify on Kaggle](https://www.kaggle.com/learn/certification/farhanagilalmunzid/geospatial-analysis) |
+| 15 | Intro to Game AI and Reinforcement Learning | 27 November 2026 | 15-intro-to-game-ai-and-reinforcement-learning-certificate.png | [Verify on Kaggle](https://www.kaggle.com/learn/certification/farhanagilalmunzid/intro-to-game-ai-and-reinforcement-learning) |
+| 16 | Intro to AI Ethics | 27 November 2026 | 16-intro-to-ai-ethics-certificate.png | [Verify on Kaggle](https://www.kaggle.com/learn/certification/farhanagilalmunzid/intro-to-ai-ethics) |
+| 17 | Intro to Programming | 27 November 2026 | 17-intro-to-programming-certificate.png | [Verify on Kaggle](https://www.kaggle.com/learn/certification/farhanagilalmunzid/intro-to-programming) |
